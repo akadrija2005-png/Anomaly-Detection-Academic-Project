@@ -48,7 +48,6 @@ No ground-truth labels, so accuracy cannot be measured. An anomaly is not proof 
 |---|---|
 | `01_Isolation_Forest.ipynb` | EDA and Isolation Forest |
 | `02_DBSCAN.ipynb` | DBSCAN, profiling and comparison |
-| `Presentation.pptx` | Summary presentation |
 | `tripadvisor_reviews.csv` | Original dataset |
 | `README.md` | Project summary and workflow |
 
